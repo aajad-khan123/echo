@@ -1,0 +1,13 @@
+name: aajad m
+
+on:
+  push:
+     branches: [main]
+
+jobs:
+   demo:
+     run-on: ubantu letest
+
+    steps:
+      -name: nofil
+       run: echo "aajad khan helo"
